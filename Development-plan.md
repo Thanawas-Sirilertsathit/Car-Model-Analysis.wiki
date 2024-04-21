@@ -1,0 +1,6 @@
+Application will be developed in 1 week iterations, starting on Monday and ending on Sunday. On Sunday, the work will be reviewed. Then, the plan and goal for the next iteration will be written or updated as needed.
+
+| Week | Major Work | Milestone |
+| ------------- | ------------- | -------------- |
+| 1 | Work on Car class that contains functions to output the dataframe with selected categories | Car class |
+| 2 | Work on CarGraph class and CarDescribe class for showing descriptive statistics and preview graphs | CarGraph class and CarDescribe class | 
