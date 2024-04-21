@@ -1,1 +1,6 @@
-Welcome to the Honkai-Star-Rail-Analysis wiki!
+Car Model Analysis program.
+
+> Project Proposal
+> Development Plan
+> Design Documents and UML Diagrams
+> How to Install
