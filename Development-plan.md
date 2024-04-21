@@ -3,4 +3,4 @@ Application will be developed in 1 week iterations, starting on Monday and endin
 | Week | Major Work | Milestone |
 | ------------- | ------------- | -------------- |
 | 1 | Work on Car class that contains functions to output the dataframe with selected categories | Car class |
-| 2 | Work on CarGraph class and CarDescribe class for showing descriptive statistics and preview graphs | CarGraph class and CarDescribe class | 
+| 2 | Work on CarGraph class and car_describe function for showing descriptive statistics and preview graphs | CarGraph class and car_describe function | 
