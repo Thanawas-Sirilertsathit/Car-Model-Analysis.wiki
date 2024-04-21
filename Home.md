@@ -1,6 +1,6 @@
 Car Model Analysis program.
 
-> Project Proposal
-> Development Plan
-> Design Documents and UML Diagrams
-> How to Install
+Project Proposal
+[Development plan](Development plan)
+Design Documents and UML Diagrams
+How to Install
