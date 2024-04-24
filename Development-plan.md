@@ -6,4 +6,4 @@ Application will be developed in 1 week iterations, starting on Monday and endin
 | 2 | Work on CarGraph class and car_describe function for showing descriptive statistics and preview graphs | CarGraph class and car_describe function |
 | 3 | Work on GUI part | CarGUI class and CarController class for MVC design | 
 | 4 | Finish up the storytelling page and statistics button command | CarGUI class and CarController class for MVC design |
-| 5 | Writing README and other files | text files in github repository |
+| 5 | Write README and other files including UML diagram and sequence diagram | text files in github repository |
