@@ -10,4 +10,6 @@ Requirements (Having items below installed)
 
 How to run the program
 
-- Run the file car_main.ppy
+- Make sure you have installed the required modules
+- Run the file car_main.py
+- The program will show up with the default graph which is price boxplot.
