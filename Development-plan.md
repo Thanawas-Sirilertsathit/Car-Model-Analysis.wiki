@@ -5,5 +5,5 @@ Application will be developed in 1 week iterations, starting on Monday and endin
 | 1 | Work on Car class that contains functions to output the dataframe with selected categories | Car class |
 | 2 | Work on CarGraph class and car_describe function for showing descriptive statistics and preview graphs | CarGraph class and car_describe function |
 | 3 | Work on GUI part | CarGUI class and CarController class for MVC design | 
-| 4 | Finish up the storytelling page and statistics button command | CarGUI class and CarController class for MVC design |
-| 5 | Write README and other files including UML diagram and sequence diagram | text files in github repository |
+| 4 | Finish up the storytelling page and statistics button command | CarStoryGUI, CarGUI class and CarController class for MVC design |
+| 5 | Write README and other files including UML diagram and sequence diagrams | text files in github repository |
