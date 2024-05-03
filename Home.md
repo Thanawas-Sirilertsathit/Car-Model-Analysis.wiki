@@ -4,5 +4,5 @@ Car Model Analysis program which analyzes the car model for customers in car sho
 | ------------- |
 | [Project proposal](https://docs.google.com/document/d/1hjkdhOOxdZACTBC58nKG86ESsQAa3i7tGv7iqxF_Brc/edit?usp=sharing) |
 | [Development plan](wiki/Development-plan) |
-| Design Documents and UML Diagrams |
+| [Designs and Diagrams](https://docs.google.com/document/d/156f1vVpa-ThG6n808GfuVLRIFvJYINe_oeZpa_gHZdg/edit?usp=sharing) |
 | [How to Install](wiki/Installation) |
