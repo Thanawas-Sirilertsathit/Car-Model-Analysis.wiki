@@ -1,4 +1,5 @@
 Car Model Analysis program which analyzes the car model for customers in car showroom or motor show.
+This program will provide users graphs and statistics of the interested car models.
 
 | Project information and documents |
 | ------------- |
